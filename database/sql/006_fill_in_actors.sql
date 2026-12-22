@@ -1,0 +1,16 @@
+INSERT OR IGNORE INTO actors (id, name, birthDate) VALUES
+(1, 'Tom Hanks', '1956-07-09'),
+(2, 'Leonardo DiCaprio', '1974-11-11'),
+(3, 'Morgan Freeman', '1937-06-01'),
+(4, 'Natalie Portman', '1981-06-09'),
+(5, 'Scarlett Johansson', '1984-11-22'),
+(6, 'Keanu Reeves', '1964-09-02'),
+(7, 'Brad Pitt', '1963-12-18'),
+(8, 'Emma Stone', '1988-11-06'),
+(9, 'Christian Bale', '1974-01-30'),
+(10, 'Matt Damon', '1970-10-08'),
+(11, 'Anne Hathaway', '1982-11-12'),
+(12, 'Jennifer Lawrence', '1990-08-15'),
+(13, 'Robert Downey Jr.', '1965-04-04'),
+(14, 'Chris Evans', '1981-06-13'),
+(15, 'Samuel L. Jackson', '1948-12-21');
